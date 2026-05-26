@@ -1,0 +1,134 @@
+{
+  "project_info": {
+    "project_number": "97903749820",
+    "project_id": "bookmybarber-c0439",
+    "storage_bucket": "bookmybarber-c0439.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97903749820:android:9b5121049fa9b06a11feb9",
+        "android_client_info": {
+          "package_name": "com.barberpartner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "97903749820-77bed0fued6eqe0atlm6ftm12onuud91.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.barberpartner",
+            "certificate_hash": "2bc72a7213d770a6bd1b137495f572dbab9f20a8"
+          }
+        },
+        {
+          "client_id": "97903749820-730p0qa32471nbe1uhor3tv322gd2089.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxoUggpEPC5ecH_zMXPP1kNhiBl5wQIyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "97903749820-730p0qa32471nbe1uhor3tv322gd2089.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "97903749820-eu7h15cmurcj7ph58ejdqm804hbbj8ne.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bookmybarber"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97903749820:android:b9d165edce56688011feb9",
+        "android_client_info": {
+          "package_name": "com.bookmybarber.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "97903749820-vvm2gvckrbstonsjpuaak1npv830iaj1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bookmybarber.customer",
+            "certificate_hash": "58f78617cebe127573115e41e05b597423168e3f"
+          }
+        },
+        {
+          "client_id": "97903749820-730p0qa32471nbe1uhor3tv322gd2089.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxoUggpEPC5ecH_zMXPP1kNhiBl5wQIyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "97903749820-730p0qa32471nbe1uhor3tv322gd2089.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "97903749820-eu7h15cmurcj7ph58ejdqm804hbbj8ne.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bookmybarber"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:97903749820:android:a4342ccfd5ac66da11feb9",
+        "android_client_info": {
+          "package_name": "com.bookmybarber.partner"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "97903749820-730p0qa32471nbe1uhor3tv322gd2089.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDxoUggpEPC5ecH_zMXPP1kNhiBl5wQIyg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "97903749820-730p0qa32471nbe1uhor3tv322gd2089.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "97903749820-eu7h15cmurcj7ph58ejdqm804hbbj8ne.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.bookmybarber"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
