@@ -1,4 +1,4 @@
-# 💈 Book My Barber - Customer App
+# 💈 Book My Barber -App
 <img width="720" height="1604" alt="Booking History" src="https://github.com/user-attachments/assets/22609ec7-166f-449a-8025-b5240824c9a7" />
 
 A complete Full-Stack Aggregator Platform built with **Flutter** and **Firebase**.
